@@ -4,11 +4,11 @@
 
 ### BCA (AI & ML) Student | Full-Stack Developer | AI/ML Enthusiast
 
-I build practical web applications and AI-powered tools, combining backend engineering,
-machine learning, and thoughtful user experiences.
+I build practical web applications and AI-powered tools, combining backend engineering, machine learning, and thoughtful user experiences.
 
 [![GitHub](https://img.shields.io/badge/GitHub-shahidk07-181717?style=for-the-badge&logo=github)](https://github.com/shahidk07)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/shahid-khan-b5617934a/)
+[![YouTube](https://img.shields.io/badge/YouTube-yt--shahidkx07-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@yt-shahidkx07)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shahidkhan88892@gmail.com)
 
 </div>
@@ -17,20 +17,30 @@ machine learning, and thoughtful user experiences.
 
 ## About Me
 
-I'm a **BCA student specializing in Artificial Intelligence and Machine Learning at UPES, Dehradun**. I enjoy turning ideas into working software—from responsive web applications and backend systems to machine-learning and generative-AI projects.
+I'm a **BCA student specializing in Artificial Intelligence and Machine Learning at UPES, Dehradun**. I enjoy turning ideas into working software—from AI-powered applications and backend systems to machine-learning projects and responsive web experiences.
 
-My experience includes building applications with Python-based backends, JavaScript frontends, databases, computer vision, and retrieval-augmented generation (RAG). I like understanding how systems work end to end and continuously improving my engineering skills.
+My experience includes Python-based backends, JavaScript frontends, databases, computer vision, deep learning, and retrieval-augmented generation (RAG). I enjoy understanding how systems work end to end and continuously improving my engineering skills.
 
-## Featured Projects
+## Deep Learning & Computer Vision Projects
 
-| Project | What it does | Built with |
-|---|---|---|
-| **[FitnessVision](https://github.com/shahidk07)** | An AI fitness guide that analyzes live body movements, counts exercise repetitions, detects posture mistakes, and provides corrective feedback. | Python · Django · OpenCV · MediaPipe · CNN |
-| **[RAG-Based Assessment Agent](https://github.com/shahidk07)** | A retrieval-augmented system that semantically searches SHL assessments and uses an LLM to help recommend relevant assessments. | Python · FastAPI · FAISS · Sentence Transformers · Groq |
-| **[Kabir Pharmacy](https://github.com/shahidk07)** | A pharmacy management and customer-facing application with inventory, order management, low-stock and expiry alerts, and an admin portal. | Python · FastAPI · PostgreSQL · HTML · CSS · JavaScript |
-| **[Shahid Store](https://github.com/shahidk07)** | An e-commerce website project focused on product discovery, shopping-cart interactions, and responsive storefront design. | HTML · CSS · JavaScript |
+| Project | Description | Technologies | Live Demo |
+|---|---|---|---|
+| **FitnessVision** | An AI fitness guide that analyzes live body movements, counts exercise repetitions, detects posture mistakes, and provides corrective feedback. | Python · Django · OpenCV · MediaPipe · CNN | [View Project](https://fitnessvision.onrender.com) |
 
-> **Project links:** The links above currently point to my GitHub profile because I don't have verified individual repository URLs available here. Replace each with its repository or live-demo URL when ready.
+## Generative AI & Full-Stack Projects
+
+| Project | Description | Technologies | Live Demo |
+|---|---|---|---|
+| **RAG-Based Assessment Agent** | A retrieval-augmented system that semantically searches SHL assessments and uses an LLM to help recommend relevant assessments. | Python · FastAPI · FAISS · Sentence Transformers · Groq | [View Project](https://assessment-agent-rag.onrender.com/) |
+| **Kabir Pharmacy** | A pharmacy management and customer-facing application with inventory, order management, low-stock and expiry alerts, and an admin portal. | Python · FastAPI · PostgreSQL · HTML · CSS · JavaScript | [View Project](https://kabirpharmacy.onrender.com/) |
+| **Shahid Store** | An e-commerce website project focused on product discovery, shopping-cart interactions, and responsive storefront design. | HTML · CSS · JavaScript | — |
+
+## Machine Learning Projects
+
+| Project | Description | Technologies | Live Demo |
+|---|---|---|---|
+| **AI Air Quality Prediction System** | A machine-learning application that predicts air quality using environmental parameters and historical data. | Python · Scikit-learn · Pandas · NumPy | [View Project](https://airqualitypredictionsystem-1.onrender.com) |
+| **Customer Churn Prediction System** | A predictive ML model that identifies customers likely to discontinue a service using customer-related features. | Python · Scikit-learn · Pandas | — |
 
 ## Tech Stack
 
@@ -41,7 +51,6 @@ My experience includes building applications with Python-based backends, JavaScr
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 **Backend & Web**
@@ -55,6 +64,7 @@ My experience includes building applications with Python-based backends, JavaScr
 
 **AI, Data & Tools**
 
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
@@ -66,18 +76,19 @@ My experience includes building applications with Python-based backends, JavaScr
 
 ## Core Interests
 
-- **Artificial Intelligence & Machine Learning** — model development, experimentation, and practical AI applications.
-- **Generative AI & RAG** — LLM applications, semantic search, embeddings, and vector databases.
-- **Computer Vision** — pose estimation, image processing, and real-time visual analysis.
+- **Deep Learning & Computer Vision** — neural networks, pose estimation, image processing, and real-time visual analysis.
+- **Generative AI & Agentic AI** — LLM applications, AI agents, RAG pipelines, semantic search, embeddings, and vector databases.
+- **Machine Learning** — model development, experimentation, feature engineering, and model evaluation.
 - **Backend Development** — API design, databases, authentication, and application architecture.
 - **Web Development** — building responsive, useful, and polished user experiences.
-- **Android Development** — learning native Android development with Java.
+- **Android Development** — native Android development with Java.
 
 ## Currently Exploring
 
-- Building reliable LLM-powered applications.
-- Improving my understanding of machine-learning workflows and model evaluation.
-- Developing backend systems that are maintainable and production-ready.
+- Generative AI and Agentic AI.
+- Building intelligent AI agents and LLM-powered applications.
+- Deepening my understanding of deep-learning architectures and model evaluation.
+- Developing maintainable, production-ready backend systems.
 - Native Android development with Java.
 
 ---
@@ -88,6 +99,6 @@ My experience includes building applications with Python-based backends, JavaScr
 
 I'm always interested in learning, collaborating, and working on meaningful projects.
 
-**[GitHub](https://github.com/shahidk07) · [LinkedIn](https://www.linkedin.com/in/shahid-khan-b5617934a/) · [Email](mailto:shahidkhan88892@gmail.com)**
+**[GitHub](https://github.com/shahidk07) · [LinkedIn](https://www.linkedin.com/in/shahid-khan-b5617934a/) · [YouTube](https://www.youtube.com/@yt-shahidkx07) · [Email](mailto:shahidkhan88892@gmail.com)**
 
 </div>
