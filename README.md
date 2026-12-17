@@ -1,14 +1,20 @@
 <div align="center">
 
-# Hi, I'm Shahid Khan 👋
+## About Me
 
-### BCA (AI & ML) Student | Full-Stack Developer | AI/ML Enthusiast
+I'm Shahid Khan, from **Allahabad (Prayagraj), Uttar Pradesh, India**. Currently, I'm living in **Dehradun**, pursuing a BCA degree specializing in Artificial Intelligence and Machine Learning at **UPES**.
+
+I've also spent three years in **Delhi**, an experience that contributed to my personal growth and broadened my perspective.
+
+I'm passionate about building intelligent applications, exploring emerging AI technologies, and developing software that solves real-world problems.
+
+### Full-Stack Developer | AI/ML Enthusiast
 
 I build practical web applications and AI-powered tools, combining backend engineering, machine learning, and thoughtful user experiences.
 
 [![GitHub](https://img.shields.io/badge/GitHub-shahidk07-181717?style=for-the-badge&logo=github)](https://github.com/shahidk07)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/shahid-khan-b5617934a/)
-[![YouTube](https://img.shields.io/badge/YouTube-yt--shahidkx07-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@yt-shahidkx07)
+[![YouTube](https://img.shields.io/badge/YouTube-yt--shahidkx07-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@shahidkx07)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shahidkhan88892@gmail.com)
 
 </div>
@@ -33,14 +39,13 @@ My experience includes Python-based backends, JavaScript frontends, databases, c
 |---|---|---|---|
 | **RAG-Based Assessment Agent** | A retrieval-augmented system that semantically searches SHL assessments and uses an LLM to help recommend relevant assessments. | Python · FastAPI · FAISS · Sentence Transformers · Groq | [View Project](https://assessment-agent-rag.onrender.com/) |
 | **Kabir Pharmacy** | A pharmacy management and customer-facing application with inventory, order management, low-stock and expiry alerts, and an admin portal. | Python · FastAPI · PostgreSQL · HTML · CSS · JavaScript | [View Project](https://kabirpharmacy.onrender.com/) |
-| **Shahid Store** | An e-commerce website project focused on product discovery, shopping-cart interactions, and responsive storefront design. | HTML · CSS · JavaScript | — |
 
 ## Machine Learning Projects
 
 | Project | Description | Technologies | Live Demo |
 |---|---|---|---|
 | **AI Air Quality Prediction System** | A machine-learning application that predicts air quality using environmental parameters and historical data. | Python · Scikit-learn · Pandas · NumPy | [View Project](https://airqualitypredictionsystem-1.onrender.com) |
-| **Customer Churn Prediction System** | A predictive ML model that identifies customers likely to discontinue a service using customer-related features. | Python · Scikit-learn · Pandas | — |
+| **Customer Churn Prediction System** | A predictive ML model that identifies customers likely to discontinue a service using customer-related features. | Python · Scikit-learn · Pandas | — | [View Project](https://customer-churn-prediction-system-oa6x.onrender.com)
 
 ## Tech Stack
 
@@ -99,6 +104,5 @@ My experience includes Python-based backends, JavaScript frontends, databases, c
 
 I'm always interested in learning, collaborating, and working on meaningful projects.
 
-**[GitHub](https://github.com/shahidk07) · [LinkedIn](https://www.linkedin.com/in/shahid-khan-b5617934a/) · [YouTube](https://www.youtube.com/@yt-shahidkx07) · [Email](mailto:shahidkhan88892@gmail.com)**
 
 </div>
