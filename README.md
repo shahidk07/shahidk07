@@ -44,7 +44,8 @@ My work bridges **Python-based backends, JavaScript frontends, databases, comput
 >
 > A pharmacy management and customer-facing platform featuring inventory tracking, order management, low-stock and expiry alerts, and a dedicated admin portal.
 >
-> `Python` &nbsp;·&nbsp; `FastAPI` &nbsp;·&nbsp; `PostgreSQL` &nbsp;·&nbsp; `HTML` &nbsp;·&nbsp; `CSS` &nbsp;·&nbsp; `JavaScript`
+> `Python` &nbsp;·&nbsp; `FastAPI` &nbsp;·&nbsp; `PostgreSQL` &nbsp;·&nbsp; `HTML` &nbsp;·&nbsp; `CSS` &nbsp;·&nbsp; `JavaScript` &nbsp;·&nbsp; `Microsoft Azure`
+&nbsp;·&nbsp; 'Docker` &nbsp;·&nbsp; `Webhooks`
 
 ### 04 · AI Air Quality Prediction System &nbsp; [![Live Demo](https://img.shields.io/badge/Live_Demo-↗-0F766E?style=flat-square)](https://airqualitypredictionsystem-1.onrender.com)
 
