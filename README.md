@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0F172A,55:1E293B,100:115E59&height=155&section=header&text=Shahid%20Khan&fontSize=42&fontColor=F8FAFC&desc=Full-Stack%20Developer%20%C2%B7%20AI%20%26%20Machine%20Learning&descSize=16&fontAlignY=42&descAlignY=66" width="100%" alt="Shahid Khan — Full-Stack Developer · AI & Machine Learning" />
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0F172A,55:1E293B,100:115E59&height=155&section=header&text=Shahid%20Khan&fontSize=42&fontColor=F8FAFC&desc=Full-Stack%20Developer%20%C2%B7%20AI%20%26amp%3B%20Machine%20Learning&descSize=16&fontAlignY=42&descAlignY=66" width="100%" alt="Shahid Khan — Full-Stack Developer · AI & Machine Learning" />
 </div>
 
 <p align="center">
